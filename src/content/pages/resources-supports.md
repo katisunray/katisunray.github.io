@@ -50,9 +50,18 @@ seo:
     <div class="grid gap-5 md:grid-cols-2">
       <article class="rounded-2xl border border-brand-100 bg-brand-50/60 p-7 transition-shadow hover:shadow-soft md:p-8">
         <p class="mb-5 text-sm font-semibold uppercase tracking-[0.18em] text-brand-700">Prenatal + postnatal care</p>
-        <h3 class="text-2xl font-serif font-semibold text-neutral-900">Kaer Women’s Wellness</h3>
-        <p class="mt-3 leading-7 text-neutral-700">Formerly Yoga Mamas, Kaer offers prenatal preparation, postnatal physiotherapy, and prenatal and postnatal mom-and-baby yoga classes.</p>
-        <a href="https://kaer.ca/" target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center font-semibold text-brand-800 underline decoration-brand-300 underline-offset-4 hover:text-brand-600">Visit Kaer Women’s Wellness <span aria-hidden="true" class="ml-2">↗</span></a>
+        <ol class="list-decimal space-y-6 pl-6 marker:font-semibold marker:text-brand-700">
+          <li class="pl-1">
+            <h3 class="text-2xl font-serif font-semibold text-neutral-900">Groove Physiotherapy</h3>
+            <p class="mt-3 leading-7 text-neutral-700">Groove offers pelvic health physiotherapy during pregnancy and after birth. Their team can help you prepare for labour, care for a C-section scar, and return to exercise at a pace that feels right for you. With 2 locations in the East End of Toronto, babies are always welcome there.</p>
+            <a href="https://groovephysiotherapy.com/" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center font-semibold text-brand-800 underline decoration-brand-300 underline-offset-4 hover:text-brand-600">Visit Groove Physiotherapy <span aria-hidden="true" class="ml-2">↗</span></a>
+          </li>
+          <li class="pl-1">
+            <h3 class="text-2xl font-serif font-semibold text-neutral-900">Kaer Women’s Wellness</h3>
+            <p class="mt-3 leading-7 text-neutral-700">Formerly Yoga Mamas, Kaer offers prenatal preparation, postnatal physiotherapy, and prenatal and postnatal mom-and-baby yoga classes.</p>
+            <a href="https://kaer.ca/" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center font-semibold text-brand-800 underline decoration-brand-300 underline-offset-4 hover:text-brand-600">Visit Kaer Women’s Wellness <span aria-hidden="true" class="ml-2">↗</span></a>
+          </li>
+        </ol>
       </article>
 
       <article class="rounded-2xl border border-accent-100 bg-accent-50/60 p-7 transition-shadow hover:shadow-soft md:p-8">
@@ -87,9 +96,10 @@ seo:
 
       <article class="rounded-2xl border border-accent-200 bg-accent-50 p-7 text-neutral-900 shadow-medium transition-shadow hover:shadow-large md:p-8">
         <p class="mb-5 text-sm font-semibold uppercase tracking-[0.18em] text-accent-700">A few more places to begin</p>
-        <h3 class="text-2xl font-serif font-semibold">Kati Sunray Studio</h3>
+        <h3 class="text-2xl font-serif font-semibold">Kati Sunray Studio &amp; Mindful Presence</h3>
         <p class="mt-3 leading-7 text-neutral-700">Meaningful products and resources to help families be more present and celebrate the simple, extraordinary moments together.</p>
         <div class="mt-6 space-y-3 border-t border-accent-200/70 pt-5 text-sm">
+          <a href="{{ '/shop/mindful-presence-parenting-workshops/' | url }}" class="block text-accent-800 underline decoration-accent-300 underline-offset-4 hover:text-accent-600">Mindful Presence &amp; Mindful Parenting Workshops</a>
           <a href="https://katisunraystudio.myshopify.com/" target="_blank" rel="noopener noreferrer" class="block text-accent-800 underline decoration-accent-300 underline-offset-4 hover:text-accent-600">Online shop <span aria-hidden="true">↗</span></a>
           <a href="https://katisunraystudio.gumroad.com/" target="_blank" rel="noopener noreferrer" class="block text-accent-800 underline decoration-accent-300 underline-offset-4 hover:text-accent-600">Online resources and printables <span aria-hidden="true">↗</span></a>
           <a href="https://katisunray.github.io/" target="_blank" rel="noopener noreferrer" class="block text-accent-800 underline decoration-accent-300 underline-offset-4 hover:text-accent-600">Website and art prints <span aria-hidden="true">↗</span></a>
@@ -102,7 +112,7 @@ seo:
 
 <section class="bg-gradient-to-br from-brand-50 to-accent-50 py-14">
   <div class="container-custom text-center">
-    <p class="mx-auto max-w-2xl text-lg leading-8 text-neutral-700">A new baby changes everything. The right support can make the early days feel a little more spacious.</p>
+    <p class="mx-auto max-w-2xl text-lg leading-8 text-neutral-700">A new baby changes everything. The right support can make the early days feel a little lighter and help you feel more grounded.</p>
     <a href="{{ '/shop/' | url }}" class="btn-secondary mt-7">Browse thoughtful family gifts</a>
   </div>
 </section>
